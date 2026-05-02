@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Review Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <p class="tag">ISY503 Intelligent Systems</p>
+            <h1>Amazon Review Sentiment Analysis</h1>
+            <p class="subtitle">Enter a product review and the trained NLP model will classify it as positive or negative.</p>
+        </section>
+        <form method="POST" class="card">
+            <label for="review_text">Review text</label>
+            <textarea id="review_text" name="review_text" rows="6" placeholder="Example: This product works perfectly and I would recommend it.">{{ review_text }}</textarea>
+            <button type="submit">Analyse Sentiment</button>
+        </form>
+        {% if result %}
+        <section class="result">
+            <h2>{{ result }}</h2>
+            {% if confidence %}<p>Confidence: {{ confidence }}</p>{% endif %}
+        </section>
+        {% endif %}
+    </main>
+</body>
+</html>

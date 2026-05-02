@@ -1,0 +1,21 @@
+ISY503 NLP Sentiment Analysis Training Results
+Total reviews used: 7998
+Training set: 5598
+Validation set: 1200
+Test set: 1200
+Validation accuracy: 0.8033
+Test accuracy: 0.8158
+
+Classification Report:
+                 precision    recall  f1-score   support
+
+Negative review       0.81      0.83      0.82       600
+Positive review       0.82      0.80      0.81       600
+
+       accuracy                           0.82      1200
+      macro avg       0.82      0.82      0.82      1200
+   weighted avg       0.82      0.82      0.82      1200
+
+Confusion Matrix:
+[[497 103]
+ [118 482]]
